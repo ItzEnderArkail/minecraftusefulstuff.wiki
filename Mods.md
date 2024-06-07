@@ -10,15 +10,25 @@ Mods can really help optimize the game, here's an explanation of few of them
 
 I do not recommend to use optifine as it is really bad for performance for the most recent versions compared to sodium and the others
 
+***
+
 # Fabric
 :)
 
 ## 1.20.1
+**Sodium** modrinth / curseforge
+
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / curseforge
 
 ## 1.18.2
+**Sodium** modrinth / curseforge
+
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / curseforge
 
 ## 1.16.5
+**Sodium** modrinth / curseforge
 
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / curseforge
 
 # Forge
 :)
@@ -28,12 +38,18 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Embeddium** modrinth / curseforge
 
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / curseforge
+
 ## 1.18.2
 **Embeddium** modrinth / curseforge
 
 **Rubidium** modrinth / curseforge
 
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / curseforge
+
 ## 1.16.5
 **Embeddium** modrinth / curseforge
 
 **Rubidium** modrinth / curseforge
+
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / curseforge
