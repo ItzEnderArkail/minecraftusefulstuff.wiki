@@ -34,23 +34,23 @@ I do not recommend to use optifine as it is really bad for performance for the m
 :)
 
 ## 1.20.1
-**Xenon** modrinth / curseforge
+**Xenon** [modrinth](https://modrinth.com/mod/xenon-forge/versions?l=forge) / curseforge
 
-**Embeddium** modrinth / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.20.1) / curseforge
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.20.1) / curseforge (USE IT IF YOUR GPU IS TOO OLD AND EMBEDDIUM CRASHES)
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / curseforge
 
 ## 1.18.2
-**Embeddium** modrinth / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.18.2) / curseforge
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.18.2) / curseforge
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / curseforge
 
 ## 1.16.5
-**Embeddium** modrinth / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / curseforge
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.16.5) / curseforge
 
