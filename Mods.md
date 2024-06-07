@@ -16,17 +16,17 @@ I do not recommend to use optifine as it is really bad for performance for the m
 :)
 
 ## 1.20.1
-**Sodium** modrinth / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.20.1) / curseforge
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / curseforge
 
 ## 1.18.2
-**Sodium** modrinth / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.18.2) / curseforge
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / curseforge
 
 ## 1.16.5
-**Sodium** modrinth / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.16.5) / curseforge
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / curseforge
 
