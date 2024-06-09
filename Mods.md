@@ -72,7 +72,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 ## 1.16.5
 **Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / curseforge
 
-**Rubidium Extras** ~~modrinth~~ / [curseforge](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1) forge version of Sodium Extra for Embeddium/Rubidium
+**Rubidium Extras** ~~modrinth~~ / [curseforge](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1) (forge version of Sodium Extra for Embeddium/Rubidium)
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.16.5) / curseforge
 
