@@ -22,7 +22,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
 ## 1.18.2
 **Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.18.2) / curseforge
@@ -31,7 +31,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.18.2) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
 ## 1.16.5
 **Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.16.5) / curseforge
@@ -40,7 +40,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.16.5) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
 # Forge
 :)
@@ -56,7 +56,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.20.1) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=1)
 
 ## 1.18.2
 **Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.18.2) / curseforge
@@ -67,15 +67,15 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.18.2) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
 
 ## 1.16.5
 **Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / curseforge
 
-**Rubidium Extras** [curseforge](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1) forge version of Sodium Extra for Embeddium/Rubidium
+**Rubidium Extras** ~~modrinth~~ / [curseforge](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1) forge version of Sodium Extra for Embeddium/Rubidium
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.16.5) / curseforge
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.16.5) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
