@@ -56,7 +56,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.20.1) / curseforge
 
 ## 1.18.2
 **Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.18.2) / curseforge
@@ -67,7 +67,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.18.2) / curseforge
 
 ## 1.16.5
 **Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / curseforge
@@ -76,4 +76,4 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / curseforge
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.16.5) / curseforge
