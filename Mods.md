@@ -63,7 +63,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Embeddium++** [modrinth](https://modrinth.com/mod/embeddiumplus/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddiumplus/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
 
-**Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/rubidium/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
+**Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/rubidium/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1) (USE IT IF YOUR GPU IS TOO OLD AND EMBEDDIUM CRASHES)
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
