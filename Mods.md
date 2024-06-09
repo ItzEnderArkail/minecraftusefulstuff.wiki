@@ -48,7 +48,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 ## 1.20.1
 **Xenon** [modrinth](https://modrinth.com/mod/xenon-forge/versions?l=forge) / curseforge
 
-**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.20.1) / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=1)
 
 **Embeddium++** [modrinth](https://modrinth.com/mod/embeddiumplus/versions?l=forge&g=1.18.2) / curseforge
 
@@ -59,7 +59,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=1)
 
 ## 1.18.2
-**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.18.2) / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
 
 **Embeddium++** [modrinth](https://modrinth.com/mod/embeddiumplus/versions?l=forge&g=1.18.2) / curseforge
 
@@ -70,7 +70,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
 
 ## 1.16.5
-**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / curseforge
+**Embeddium** [modrinth](https://modrinth.com/mod/embeddium/versions?l=forge&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
 
 **Rubidium Extras** ~~modrinth~~ / [curseforge](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1) (forge version of Sodium Extra for Embeddium/Rubidium)
 
