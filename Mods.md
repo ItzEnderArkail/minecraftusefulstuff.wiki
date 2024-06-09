@@ -10,6 +10,8 @@ Mods can really help optimize the game, here's an explanation of few of them
 
 I do not recommend to use optifine as it is really bad for performance for the most recent versions compared to sodium and the others
 
+i also have to mention that you can't use sodium/embeddium/rubidium at the same time
+
 ***
 
 # Fabric
