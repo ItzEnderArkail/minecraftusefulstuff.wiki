@@ -20,7 +20,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
@@ -29,7 +29,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
@@ -38,7 +38,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
@@ -54,7 +54,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.20.1) / curseforge (USE IT IF YOUR GPU IS TOO OLD AND EMBEDDIUM CRASHES)
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.20.1&l=forge) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=1)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=1)
 
@@ -65,7 +65,7 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.18.2) / curseforge
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=forge) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=1)
 
@@ -76,6 +76,6 @@ I do not recommend to use optifine as it is really bad for performance for the m
 
 **Rubidium** [modrinth](https://modrinth.com/mod/rubidium/versions?l=forge&g=1.16.5) / curseforge
 
-**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / curseforge
+**ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
