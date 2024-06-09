@@ -16,31 +16,31 @@ I do not recommend to use optifine as it is really bad for performance for the m
 :)
 
 ## 1.20.1
-**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.20.1) / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
-**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.20.1) / curseforge
+**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.10.1&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 
 ## 1.18.2
-**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.18.2) / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
-**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.18.2) / curseforge
+**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.18.2&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.18.2) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.18.2&gameVersionTypeId=4)
 
 ## 1.16.5
-**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.16.5) / curseforge
+**Sodium** [modrinth](https://modrinth.com/mod/sodium/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
-**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.16.5) / curseforge
+**Sodium Extra** [modrinth](https://modrinth.com/mod/sodium-extra/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=fabric) / curseforge
 
-**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
+**FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=fabric&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=4)
 
 # Forge
 :)
