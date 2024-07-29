@@ -5,9 +5,9 @@ Minecraft doesn't always use the same java version for all existing versions of 
 
 For 1.16.5 and below, i recommend Temurin Java 8 https://adoptium.net/es/temurin/releases/?package=jre&version=8
 
-For 1.17 to 1.20.4, i recommend Temurin Java 17 https://adoptium.net/temurin/releases/&package=jre&version=17
+For 1.17 to 1.20.4, i recommend Temurin Java 17 https://adoptium.net/temurin/releases/?package=jre&version=17
 
-For 1.20.5 and above, i recommend Temurin Java 21 or 22 https://adoptium.net/temurin/releases/&package=jre&version=21
+For 1.20.5 and above, i recommend Temurin Java 21 or 22 https://adoptium.net/temurin/releases/?package=jre&version=21
 
 ***
 
