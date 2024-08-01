@@ -11,4 +11,6 @@ For 1.20.5 and above, Java 21 or 22 https://adoptium.net/temurin/releases/?packa
 
 ***
 
+Temurin Java offers the best performance over all other types(tested myself) forge 1.20.1 gives around 60-80 more fps than graalvm and 170-240 more fps than normal java
+
 Once you have it downloaded i recommend creating a folder called Java inside the folder where your launcher is and extract the java program there, once you do that you can go to your launcher > click browse > go to the java folder and the version > bin then choose javaw
