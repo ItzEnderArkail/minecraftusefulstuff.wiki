@@ -9,5 +9,5 @@ i recommend using this launcher as is the most versatile and up to date till tod
 1. just download the the right version of prismlauncher for your OS and once downloaded extract it wherever you want
 
 ## accounts.json
-[accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work
+[accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work (make sure to have the launcher closed when doing this)
 ***
