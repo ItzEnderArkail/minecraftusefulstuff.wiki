@@ -81,3 +81,17 @@ i also have to mention that you can't use sodium/embeddium/rubidium at the same 
 **ModernFix** [modrinth](https://modrinth.com/mod/modernfix/versions?g=1.16.5&l=forge) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/modernfix/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
 
 **FerriteCore** [modrinth](https://modrinth.com/mod/ferrite-core/versions?l=forge&g=1.16.5) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/all?page=1&pageSize=20&version=1.16.5&gameVersionTypeId=1)
+
+***
+
+# Other Fabric mods
+
+1.20.1
+
+
+# Other Forge mods
+
+1.20.1
+
+**Sinytra Connector** [modrinth](https://modrinth.com/mod/connector/versions?g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sinytra-connector/files/all?page=1&pageSize=20&version=1.20.1) (Sinytra connector allows you to play with fabric mods on forge, expanding the mod selection. Keep in mind that not all mods will work as expected as this is still on **BETA**)
+> sinytra required Forigied Fabric API to work([modrinth](https://modrinth.com/mod/forgified-fabric-api/versions?g=1.20.1)/[curseforge](https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/all?page=1&pageSize=20&version=1.20.1)), as well i recommend installing Connector Extras for more compatiblity with mods 
