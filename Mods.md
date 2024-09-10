@@ -87,11 +87,11 @@ i also have to mention that you can't use sodium/embeddium/rubidium at the same 
 # Other Fabric mods
 
 1.20.1
-
+**Cardboard** [modrinth](https://modrinth.com/mod/cardboard/versions?g=1.20.1) / ~~curseforge~~ (Cardboard allows you to put bukkit/spigot/paper plugins into your instance, useful for servers, this is in **BETA** which means that most won't work well or not work at all)
 
 # Other Forge mods
 
 1.20.1
 
 **Sinytra Connector** [modrinth](https://modrinth.com/mod/connector/versions?g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/sinytra-connector/files/all?page=1&pageSize=20&version=1.20.1) (Sinytra connector allows you to play with fabric mods on forge, expanding the mod selection. Keep in mind that not all mods will work as expected as this is still on **BETA**)
-> sinytra required Forigied Fabric API to work([modrinth](https://modrinth.com/mod/forgified-fabric-api/versions?g=1.20.1)/[curseforge](https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/all?page=1&pageSize=20&version=1.20.1)), as well i recommend installing Connector Extras for more compatiblity with mods ([modrinth](https://modrinth.com/mod/connector-extras/versions?g=1.20.1)/[curseforge](https://www.curseforge.com/minecraft/mc-mods/connector-extras/files/all?page=1&pageSize=20&version=1.20.1))
+> sinytra required Forigied Fabric API to work([modrinth](https://modrinth.com/mod/forgified-fabric-api/versions?g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/all?page=1&pageSize=20&version=1.20.1)), as well i recommend installing Connector Extras for more compatiblity with mods ([modrinth](https://modrinth.com/mod/connector-extras/versions?g=1.20.1) / [curseforge](https://www.curseforge.com/minecraft/mc-mods/connector-extras/files/all?page=1&pageSize=20&version=1.20.1))
