@@ -9,7 +9,6 @@ i recommend using this launcher as is the most versatile and up to date till tod
 1. Just download the the right version of prismlauncher for your OS and once downloaded extract it wherever you want
 2. Remember to place the accounts.json file before starting the launcher
 3. Run the launcher (prismlauncher.exe)
-
 3.1 Create a shortcut to your desktop or wherever you store your games (optional)
 4. Once it opens, choose the language you want, set the min and max memory depending how much ram you have, check both "detect java automatically" and "auto-download java", customize the icons, theme and cat however you want
 > for the min and max ram: 1024 (3GB Ram or less), 2048 (4GB Ram), 4096 (8-12GB), 8192 (16GB or more)
