@@ -13,8 +13,8 @@ i recommend using this launcher as is the most versatile and up to date till tod
 4. Once it opens, choose the language you want, set the min and max memory depending how much ram you have, check both "detect java automatically" and "auto-download java", customize the icons, theme and cat however you want
 > for the min and max ram: 1024 (3GB Ram or less), 2048 (4GB Ram), 4096 (8-12GB), 8192 (16GB or more)
 5. After finishing the customization, click "Done" button (don't add any account yet)
-6. click "Accounts" at the top right then press "Manage accounts"
-7. then press "Add Offline", type any name you want and set account as default and you're done!
+6. Click "Accounts" at the top right then press "Manage accounts"
+7. Then press "Add Offline", type any name you want and set account as default and you're done!
 
 
 
