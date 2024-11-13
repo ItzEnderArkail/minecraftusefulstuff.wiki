@@ -87,7 +87,10 @@ i also have to mention that you can't use sodium/embeddium/rubidium at the same 
 # Other Fabric mods
 
 1.20.1
+
 **Cardboard** [modrinth](https://modrinth.com/mod/cardboard/versions?g=1.20.1) / ~~curseforge~~ (Cardboard allows you to put bukkit/spigot/paper plugins into your instance, useful for servers, this is in **BETA** which means that most won't work well or not work at all)
+
+**KiltMC** [github](https://github.com/KiltMC/Kilt/actions) (KiltMC allows you to play with forge mods on fabric, expanding the mod selection. Keep in mind that this project is on beta, i would say alpha and might not support all forge mods.
 
 # Other Forge mods
 
