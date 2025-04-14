@@ -17,7 +17,7 @@ i recommend using this launcher as is the most versatile and up to date till tod
 
 5. After finishing the customization, click "Done" button (don't add any account yet)
 6. Click "Accounts" at the top right then press "Manage accounts"
-7. Then press "Add Offline", type any name you want and set account as default and you're done!
+7. Add a Microsoft or a Offline account (depending if you have the game or not), type any name you want and set account as default and you're done!
 
 
 
@@ -25,3 +25,32 @@ i recommend using this launcher as is the most versatile and up to date till tod
 [accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work (make sure to have the launcher closed when doing this)
 
 ***
+
+# Prismlauncher Usage
+1. Press the add instance button at the top left
+
+![image](https://github.com/user-attachments/assets/0d6f7090-478f-48bb-9399-2c8d76d3ec6d)
+
+2. You can choose the version of the instance, the mod loader, its name, icon and the group it's gonna be(that's if you wanna group individual instances)
+
+![image](https://github.com/user-attachments/assets/fd0af3bb-c386-409f-bf8d-aa744d3cf30b)
+
+3. After you finish altering your instance press the OK button then choose the instance and press the "Edit" button at the right
+
+![image](https://github.com/user-attachments/assets/a6a8d5e5-09a6-4dec-8b75-26b20c9005e2)
+
+4. In this new menu you can alter the mod loader, version of the instance, add new mods, texture packs and shaders by going to each category
+
+![image](https://github.com/user-attachments/assets/4b146000-beaf-4140-ab44-fa6469152419)
+
+5. To add a mod/texture pack/shader just go to the desired category and press Download button at the right (mods will always get filtered for the desired minecraft version and mod loader you're using, you can always tweak the filters to also show mods from other version or other mod loaders)
+
+![image](https://github.com/user-attachments/assets/60b3482f-d77d-45cd-9f4c-9a72e589d58d)
+
+You're done!
+
+
+
+Remember to press the black cat button at the top
+
+
