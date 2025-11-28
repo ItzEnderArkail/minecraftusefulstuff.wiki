@@ -16,6 +16,8 @@ i recommend using this launcher as is the most versatile and up to date till tod
 > ! Setting more ram is useless and could probably impact your performance in a bad way both in game and your pc resource usage !
 
 5. After finishing the customization, click "Done" button (don't add any account yet)
+* 5.1 Close the launcher and add the accounts.json file inside the prismlauncher files where the launcher is installed
+* 5.2 Start the launcher again
 6. Click "Accounts" at the top right then press "Manage accounts"
 7. Add a Microsoft or a Offline account (depending if you have the game or not), type any name you want and set account as default and you're done!
 
