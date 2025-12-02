@@ -1,3 +1,5 @@
+Do you want to get rid of tlauncher and get a better launcher which you can still use no premium accounts (not oficially)? try out the method below
+
 # [Prismlauncher](https://prismlauncher.org/download/?from=button) (get the portable version)
 i recommend using this launcher as is the most versatile and up to date till today, it allows you to import and export modrinth/curseforge modpacks, download mods from the launcher itself and more!
 
