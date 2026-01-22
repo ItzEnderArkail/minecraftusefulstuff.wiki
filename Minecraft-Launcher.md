@@ -35,7 +35,7 @@ If a demo popup appears that means you didn't follow the guide correctly, rememb
 
 ![image](https://github.com/user-attachments/assets/0d6f7090-478f-48bb-9399-2c8d76d3ec6d)
 
-2. You can choose the version of the instance, the mod loader, its name, icon and the group it's gonna be(that's if you wanna group individual instances)
+2. You can choose the version of the instance, the mod loader(used for loading mods, duh), its name(the name used to create a instance), icon and the group it's gonna be(that's if you wanna group individual instances)
 
 ![image](https://github.com/user-attachments/assets/fd0af3bb-c386-409f-bf8d-aa744d3cf30b)
 
@@ -43,7 +43,7 @@ If a demo popup appears that means you didn't follow the guide correctly, rememb
 
 ![image](https://github.com/user-attachments/assets/a6a8d5e5-09a6-4dec-8b75-26b20c9005e2)
 
-4. In this new menu you can alter the mod loader, version of the instance, add new mods, texture packs and shaders by going to each category
+4. In this new menu you can alter the mod loader(on the right you can find the option), version of the instance, add new mods, texture packs and shaders by going to each category
 
 ![image](https://github.com/user-attachments/assets/4b146000-beaf-4140-ab44-fa6469152419)
 
