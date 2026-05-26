@@ -26,7 +26,7 @@ i recommend using this launcher as is the most versatile and up to date till tod
 If a demo popup appears that means you didn't follow the guide correctly, remember to add the accounts.json file before opening the launcher, if you have the launcher open close it then add the file in the launcher files (replace if windows asks)
 
 ## accounts.json
-[accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work (make sure to have the launcher closed when doing this)
+[accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work (make sure to have the launcher closed when doing this if you are using any version below [10.0.0-pre1](https://github.com/PrismLauncher/PrismLauncher/releases/tag/9.4))
 
 ***
 
