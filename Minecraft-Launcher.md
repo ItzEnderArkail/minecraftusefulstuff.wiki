@@ -1,39 +1,30 @@
-# Do you want to get rid of tlauncher or the official minecraft launcher and get a better launcher which you can still use no premium accounts (not oficially)? try out the method below
+# Do you want to get rid of tlauncher or the official minecraft launcher and get a better launcher which you can still use no premium accounts (not oficially)? try out the method below (images might be outdated due to reasons)
 
-# PrismLauncher (Portable Version)
-### [Linux](https://github.com/PrismLauncher/PrismLauncher/releases/download/9.4/PrismLauncher-Linux-Qt6-Portable-9.4.tar.gz) | [MacOS](https://github.com/PrismLauncher/PrismLauncher/releases/download/9.4/PrismLauncher-macOS-9.4.zip) | [Windows](https://github.com/PrismLauncher/PrismLauncher/releases/download/9.4/PrismLauncher-Windows-MSVC-Portable-9.4.zip)
-i recommend using this launcher as is the most versatile and up to date till today, it allows you to import and export modrinth/curseforge modpacks, download mods from the launcher itself and more!
+# PineconeMC (Portable Version)
+### [Windows](https://github.com/ElyPrismLauncher/Launcher/releases/download/11.1.0/PineconeMC-Windows-MSVC-Portable-11.1.0.zip)
+this is a fork of prismlauncher which allows for offline accounts to be used without a microsoft account
 
 
 
 ***
 
-# PrismLauncher installation
-1. Just download the the right version of prismlauncher for your OS and once downloaded extract it wherever you want
-2. Remember to place the accounts.json file in the launcher files before starting the launcher
-3. Run the launcher (prismlauncher.exe)
-* 3.1 Create a shortcut to your desktop or wherever you store your games (optional)
-4. Once it opens, choose the language you want, set the min and max memory depending how much ram you have, check both "detect java automatically" and "auto-download java", customize the icons, theme and cat however you want
+# PineconeMC installation
+1. Download and extract the launcher anywhere you want and run the (elyprismlauncher.exe)
+* 1.1 Create a shortcut to your desktop or wherever you store your games (optional)
+2. Once it opens, choose the language you want, set the min and max memory depending how much ram you have, check both "detect java automatically" and "auto-download java", customize the icons, theme and cat however you want
 > Memory Values should go like this:
 > Minimum should always be **512**
 > Max should be whatever value your system memory is capable of (you can also set custom values to different modpacks/instances later): 1024 (3GB Ram or less), 2048 (4-6GB Ram), 4096 (8-12GB), 8192 (16GB+)
 
 > ! Setting more ram is useless and could probably impact your performance in a bad way both in game and your pc resource usage !
 
-5. After finishing the customization, click "Done" button (don't add any account yet)
-* 5.1 Close the launcher and add the accounts.json file inside the prismlauncher files where the launcher is installed
-* 5.2 Start the launcher again
-6. Click "Accounts" at the top right then press "Manage accounts"
-7. Add a Microsoft or a Offline account (depending if you have the game or not), type any name you want and set account as default and you're done!
+3. Click "Accounts" at the top right then press "Manage accounts"
+4. Add a Microsoft or a Offline account (depending if you have the game or not), type any name you want and set account as default and you're done!
 
-If a demo popup appears that means you didn't follow the guide correctly, remember to add the accounts.json file before opening the launcher, if you have the launcher open close it then add the file in the launcher files (replace if windows asks)
-
-## accounts.json
-[accounts.json](https://www.mediafire.com/file/mona1y05yzrlm1f/accounts.json/file) place this file inside the same folder as the launcher executable for it to work (make sure to have the launcher closed when doing this)
 
 ***
 
-# Prismlauncher Usage
+# PineconeMC Usage
 1. Press the add instance button at the top left
 
 ![image](https://github.com/user-attachments/assets/0d6f7090-478f-48bb-9399-2c8d76d3ec6d)
