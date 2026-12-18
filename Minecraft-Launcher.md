@@ -1,6 +1,6 @@
 # Do you want to get rid of tlauncher or the official minecraft launcher and get a better launcher which you can still use no premium accounts (not oficially)? try out the method below (images might be outdated due to reasons)
 
-# FreesmLauncher (Portable Version) ( [URL to the Github](https://github.com/FreesmTeam/FreesmLauncher) )
+# [FreesmLauncher](https://github.com/FreesmTeam/FreesmLauncher) (Portable Version)
 ### [Windows](https://github.com/FreesmTeam/FreesmLauncher/releases/download/3.0.0/FreesmLauncher-Windows-MinGW-w64-Portable-3.0.0.zip)
 this is a fork of prismlauncher which allows for offline accounts to be used without a microsoft account
 
