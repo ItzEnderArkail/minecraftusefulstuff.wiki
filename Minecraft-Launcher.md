@@ -1,15 +1,15 @@
 # Do you want to get rid of tlauncher or the official minecraft launcher and get a better launcher which you can still use no premium accounts (not oficially)? try out the method below (images might be outdated due to reasons)
 
-# PineconeMC (Portable Version)
-### [Windows](https://github.com/ElyPrismLauncher/Launcher/releases/download/11.1.0/PineconeMC-Windows-MSVC-Portable-11.1.0.zip)
+# FreesmLauncher (Portable Version) ( [URL to the Github](https://github.com/FreesmTeam/FreesmLauncher) )
+### [Windows](https://github.com/FreesmTeam/FreesmLauncher/releases/download/3.0.0/FreesmLauncher-Windows-MinGW-w64-Portable-3.0.0.zip)
 this is a fork of prismlauncher which allows for offline accounts to be used without a microsoft account
 
 
 
 ***
 
-# PineconeMC installation
-1. Download and extract the launcher anywhere you want and run the (elyprismlauncher.exe)
+# FreesmLauncher installation
+1. Download and extract the launcher anywhere you want and run the (freesmlauncher.exe)
 * 1.1 Create a shortcut to your desktop or wherever you store your games (optional)
 2. Once it opens, choose the language you want, set the min and max memory depending how much ram you have, check both "detect java automatically" and "auto-download java", customize the icons, theme and cat however you want
 > Memory Values should go like this:
@@ -24,7 +24,7 @@ this is a fork of prismlauncher which allows for offline accounts to be used wit
 
 ***
 
-# PineconeMC Usage
+# FreesmLauncher Usage
 1. Press the add instance button at the top left
 
 ![image](https://github.com/user-attachments/assets/0d6f7090-478f-48bb-9399-2c8d76d3ec6d)
